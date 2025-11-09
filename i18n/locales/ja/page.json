@@ -1,0 +1,36 @@
+{
+  "page": {
+    "title": "Nuxt I18n パフォーマンス検証",
+    "description": "ssr: false の時、複数の言語ファイル読み込みがLCPに影響があることを検証します",
+    "languageSwitcher": {
+      "title": "言語切り替え",
+      "currentLanguage": "現在の言語:",
+      "fallbackLanguage": "フォールバック言語:"
+    },
+    "translationSamples": {
+      "title": "翻訳テキストのサンプル",
+      "fileLabel": "ファイル{number} のサンプル"
+    },
+    "instructions": {
+      "title": "確認方法",
+      "step1": "開発者ツールを開く（F12）",
+      "step2": "Networkタブで Throttling を \"Fast 4G\" に設定",
+      "step3": "ページをリロード（Ctrl+Shift+R / Cmd+Shift+R）",
+      "step4": "Network タブで locale*.json ファイルが1つずつ順番に読み込まれるのを確認",
+      "step5": "Performance タブでLCPへの影響を測定"
+    },
+    "verificationPoints": {
+      "title": "検証ポイント",
+      "point1": "10ファイルすべてのロード完了まで待たないと、ページのメインコンテンツが表示されない",
+      "point2": "言語切り替え時にも、その言語の10ファイルを直列読み込みする必要がある"
+    }
+  },
+  "common": {
+    "languages": {
+      "ja": "日本語",
+      "en": "English",
+      "zhHans": "简体中文",
+      "zhHant": "繁體中文"
+    }
+  }
+}

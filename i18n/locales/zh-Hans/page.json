@@ -1,0 +1,36 @@
+{
+  "page": {
+    "title": "Nuxt I18n 性能验证",
+    "description": "验证当 ssr: false 时，加载多个语言文件对 LCP 的影响",
+    "languageSwitcher": {
+      "title": "语言切换",
+      "currentLanguage": "当前语言：",
+      "fallbackLanguage": "备用语言："
+    },
+    "translationSamples": {
+      "title": "翻译文本示例",
+      "fileLabel": "文件 {number} 的示例"
+    },
+    "instructions": {
+      "title": "验证方法",
+      "step1": "打开开发者工具（F12）",
+      "step2": "在 Network 选项卡中将 Throttling 设置为 \"Fast 4G\"",
+      "step3": "重新加载页面（Ctrl+Shift+R / Cmd+Shift+R）",
+      "step4": "在 Network 选项卡中确认 locale*.json 文件按顺序逐个加载",
+      "step5": "在 Performance 选项卡中测量对 LCP 的影响"
+    },
+    "verificationPoints": {
+      "title": "验证要点",
+      "point1": "在所有 10 个文件加载完成之前，页面主要内容不会显示",
+      "point2": "切换语言时，也需要串行加载该语言的 10 个文件"
+    }
+  },
+  "common": {
+    "languages": {
+      "ja": "日本語",
+      "en": "English",
+      "zhHans": "简体中文",
+      "zhHant": "繁體中文"
+    }
+  }
+}

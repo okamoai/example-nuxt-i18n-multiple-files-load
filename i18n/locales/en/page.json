@@ -1,0 +1,36 @@
+{
+  "page": {
+    "title": "Nuxt I18n Performance Verification",
+    "description": "Verify how loading multiple language files affects LCP when ssr: false",
+    "languageSwitcher": {
+      "title": "Language Switcher",
+      "currentLanguage": "Current language:",
+      "fallbackLanguage": "Fallback language:"
+    },
+    "translationSamples": {
+      "title": "Translation Text Samples",
+      "fileLabel": "Sample from File {number}"
+    },
+    "instructions": {
+      "title": "How to Verify",
+      "step1": "Open Developer Tools (F12)",
+      "step2": "Set Throttling to \"Fast 4G\" in Network tab",
+      "step3": "Reload the page (Ctrl+Shift+R / Cmd+Shift+R)",
+      "step4": "Confirm in the Network tab that locale*.json files are loaded one by one in sequence",
+      "step5": "Measure the impact on LCP in the Performance tab"
+    },
+    "verificationPoints": {
+      "title": "Verification Points",
+      "point1": "The main content of the page won't display until all 10 files have finished loading",
+      "point2": "When switching languages, all 10 files for that language must be loaded serially"
+    }
+  },
+  "common": {
+    "languages": {
+      "ja": "日本語",
+      "en": "English",
+      "zhHans": "简体中文",
+      "zhHant": "繁體中文"
+    }
+  }
+}
